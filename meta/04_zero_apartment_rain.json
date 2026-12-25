@@ -1,0 +1,23 @@
+{
+  "id": "04_zero_apartment_rain",
+  "title": "Third District Apartment",
+  "category": "Title & Chronos",
+  "description": "Zero's quiet rain-swept apartment overlooking glowing New Mecca towers, with warm amber desk lamp, steaming teacup, flickering CRT/VCR stack, VHS tape, and resting katana.",
+  "tags": [
+    "apartment",
+    "rain",
+    "cozy",
+    "crt",
+    "new-mecca",
+    "atmosphere"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/04_zero_apartment_rain.gif",
+  "ascii": "ascii/04_zero_apartment_rain.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3200,
+  "size_kb": 2525.1
+}

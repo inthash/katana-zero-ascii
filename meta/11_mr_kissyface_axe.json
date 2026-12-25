@@ -1,0 +1,24 @@
+{
+  "id": "11_mr_kissyface_axe",
+  "title": "Mr. Kissyface \u2014 Mansion Execution",
+  "category": "Bosses & Foes",
+  "description": "Towering executioner Mr. Kissyface beneath a moonlit gothic mansion window and harsh gold spotlight, raising his colossal blood-stained battle-axe before slamming it thunderously into stone.",
+  "tags": [
+    "mr_kissyface",
+    "boss",
+    "executioner",
+    "mansion",
+    "axe",
+    "purple_hood",
+    "spotlight"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/11_mr_kissyface_axe.gif",
+  "ascii": "ascii/11_mr_kissyface_axe.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2694,
+  "size_kb": 2495.7
+}

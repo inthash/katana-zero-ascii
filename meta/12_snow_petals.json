@@ -1,0 +1,25 @@
+{
+  "id": "12_snow_petals",
+  "title": "Snow \u2014 Sakura Teleport",
+  "category": "Bosses & Foes",
+  "description": "Mysterious assassin Snow stands poised beneath a glowing twilight moon and torii arch, dissolves into a swirling vortex of pink sakura petals, whips across the courtyard, and materializes on the right with a razor-sharp sword glint.",
+  "tags": [
+    "snow",
+    "boss",
+    "sakura",
+    "kimono",
+    "katana",
+    "teleport",
+    "moon",
+    "torii"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/12_snow_petals.gif",
+  "ascii": "ascii/12_snow_petals.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2582,
+  "size_kb": 2017.2
+}

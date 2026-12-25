@@ -1,0 +1,23 @@
+{
+  "id": "24_yes_that_should_work",
+  "title": "Yes, That Should Work.",
+  "category": "Weapons & Icons",
+  "description": "End-of-room CRT replay showing a zig-zag cyan katana dash eliminating 4 silhouetted enemies across a multi-level corridor, cutting hard to the iconic YES, THAT SHOULD WORK. ASCII banner.",
+  "tags": [
+    "replay",
+    "quote",
+    "yes-that-should-work",
+    "slash",
+    "vhs",
+    "iconic"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/24_yes_that_should_work.gif",
+  "ascii": "ascii/24_yes_that_should_work.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2735,
+  "size_kb": 2246.0
+}

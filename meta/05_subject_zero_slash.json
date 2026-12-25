@@ -1,0 +1,23 @@
+{
+  "id": "05_subject_zero_slash",
+  "title": "Subject Zero \u2014 Iaijutsu Dash",
+  "category": "Characters",
+  "description": "Lore-accurate Subject Zero unleashes a crouched iaijutsu draw into a multi-ghost neon dash and massive crimson-white curved katana slash.",
+  "tags": [
+    "zero",
+    "subject-zero",
+    "katana",
+    "slash",
+    "iaijutsu",
+    "dash"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/05_subject_zero_slash.gif",
+  "ascii": "ascii/05_subject_zero_slash.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2527,
+  "size_kb": 2474.6
+}

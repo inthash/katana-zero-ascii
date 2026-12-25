@@ -1,0 +1,23 @@
+{
+  "id": "18_highway_motorcycle",
+  "title": "Highway \u2014 Midnight Escape",
+  "category": "Levels & Action",
+  "description": "Kinetic side-scrolling midnight chase: Zero leaning low on a cyberpunk motorcycle with ponytail and katana streaming straight back, parallax New Mecca skyline, warm gold highway lamps, overhead helicopter spotlight, and spraying exhaust sparks.",
+  "tags": [
+    "highway",
+    "motorcycle",
+    "zero",
+    "chase",
+    "helicopter",
+    "parallax"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/18_highway_motorcycle.gif",
+  "ascii": "ascii/18_highway_motorcycle.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2105,
+  "size_kb": 2102.4
+}

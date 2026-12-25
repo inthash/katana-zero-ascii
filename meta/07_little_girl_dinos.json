@@ -1,0 +1,23 @@
+{
+  "id": "07_little_girl_dinos",
+  "title": "The Little Girl \u2014 Behemoth & Leviathan",
+  "category": "Characters",
+  "description": "A quiet warm Third District rooftop moment: the Little Girl gently holds up her plush dinosaurs Behemoth and Leviathan beneath the stars while lantern light spills from the doorway.",
+  "tags": [
+    "little-girl",
+    "behemoth",
+    "leviathan",
+    "dinos",
+    "rooftop",
+    "warm"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/07_little_girl_dinos.gif",
+  "ascii": "ascii/07_little_girl_dinos.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3000,
+  "size_kb": 1907.5
+}

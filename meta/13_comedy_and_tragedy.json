@@ -1,0 +1,24 @@
+{
+  "id": "13_comedy_and_tragedy",
+  "title": "Comedy & Tragedy \u2014 The Masked Men",
+  "category": "Nightmares & Lore",
+  "description": "The enigmatic duo in bright gold (grinning Comedy) and cool silver (weeping Tragedy) masks levitating beneath alternating spotlights and psychokinetic rings.",
+  "tags": [
+    "comedy",
+    "tragedy",
+    "masks",
+    "gold",
+    "silver",
+    "lore",
+    "vhs"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/13_comedy_and_tragedy.gif",
+  "ascii": "ascii/13_comedy_and_tragedy.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2950,
+  "size_kb": 2139.6
+}

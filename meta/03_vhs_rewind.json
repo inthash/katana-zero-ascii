@@ -1,0 +1,22 @@
+{
+  "id": "03_vhs_rewind",
+  "title": "VHS Rewind \u2014 No, That Won't Work",
+  "category": "Title & Chronos",
+  "description": "Authentic VCR tape rewind tearing backward through a carnage frame with tracking static, flashing 'NO... THAT WON'T WORK' before snapping cleanly to gold 'YES, THAT SHOULD WORK.'.",
+  "tags": [
+    "vhs",
+    "rewind",
+    "glitch",
+    "chronos",
+    "quote"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/03_vhs_rewind.gif",
+  "ascii": "ascii/03_vhs_rewind.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2805,
+  "size_kb": 1737.4
+}

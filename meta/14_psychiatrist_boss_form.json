@@ -1,0 +1,23 @@
+{
+  "id": "14_psychiatrist_boss_form",
+  "title": "Secret Boss \u2014 Chronos Withdrawal",
+  "category": "Nightmares & Lore",
+  "description": "The grotesque Psychiatrist hallucination boss looming through crimson/cyan static, flanked by undulating syringe tendrils, heartbeat shock-rings, and cracked pills.",
+  "tags": [
+    "boss",
+    "psychiatrist",
+    "chronos",
+    "horror",
+    "glitch",
+    "secret"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/14_psychiatrist_boss_form.gif",
+  "ascii": "ascii/14_psychiatrist_boss_form.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2445,
+  "size_kb": 2469.7
+}

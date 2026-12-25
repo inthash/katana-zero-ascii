@@ -1,0 +1,23 @@
+{
+  "id": "19_chinatown_dragon_lanterns",
+  "title": "Chinatown \u2014 Red Lanterns",
+  "category": "Levels & Action",
+  "description": "Rain-drenched Chinatown pagoda rooftops illuminated by a serene pale cyan moon, six high-hung swaying red-and-gold paper lanterns, vertical neon ASCII signboards, alley steam vents, and Zero leaping dramatically eave-to-eave across the moon.",
+  "tags": [
+    "chinatown",
+    "lanterns",
+    "rain",
+    "pagoda",
+    "rooftops",
+    "zero"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/19_chinatown_dragon_lanterns.gif",
+  "ascii": "ascii/19_chinatown_dragon_lanterns.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3018,
+  "size_kb": 2165.3
+}

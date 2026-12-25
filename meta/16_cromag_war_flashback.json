@@ -1,0 +1,24 @@
+{
+  "id": "16_cromag_war_flashback",
+  "title": "Cromag War \u2014 Flashback Reel",
+  "category": "Nightmares & Lore",
+  "description": "Sepia-amber and cold steel-blue war memory film reel with scrolling sprockets, burning ruins, sweeping helicopter searchlight, and Young Zero & Fifteen on the ridge.",
+  "tags": [
+    "cromag",
+    "flashback",
+    "zero",
+    "fifteen",
+    "war",
+    "film",
+    "helicopter"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/16_cromag_war_flashback.gif",
+  "ascii": "ascii/16_cromag_war_flashback.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3002,
+  "size_kb": 1874.2
+}

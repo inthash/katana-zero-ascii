@@ -1,0 +1,23 @@
+{
+  "id": "01_title_screen",
+  "title": "Katana ZERO \u2014 Title Screen",
+  "category": "Title & Chronos",
+  "description": "Neo-noir synthwave title screen over New Mecca skyline with slanted neon rain, cleaved ZERO logo slash, hit-stop sparks, and VHS HUD.",
+  "tags": [
+    "title",
+    "logo",
+    "synthwave",
+    "new-mecca",
+    "slash",
+    "vhs"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/01_title_screen.gif",
+  "ascii": "ascii/01_title_screen.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2800,
+  "size_kb": 3305.2
+}

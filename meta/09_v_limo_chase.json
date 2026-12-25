@@ -1,0 +1,25 @@
+{
+  "id": "09_v_limo_chase",
+  "title": "V \u2014 Limo & Purple Tracksuit",
+  "category": "Bosses & Foes",
+  "description": "Flamboyant gangster V leans out of his roaring armored limousine at night, purple pompadour gleaming under passing cyan/magenta highway lights while unleashing rapid amber SMG bursts.",
+  "tags": [
+    "v",
+    "boss",
+    "limo",
+    "tracksuit",
+    "pompadour",
+    "highway",
+    "smg",
+    "neon"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/09_v_limo_chase.gif",
+  "ascii": "ascii/09_v_limo_chase.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2348,
+  "size_kb": 2390.9
+}

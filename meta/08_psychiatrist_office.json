@@ -1,0 +1,23 @@
+{
+  "id": "08_psychiatrist_office",
+  "title": "The Psychiatrist \u2014 Session",
+  "category": "Characters",
+  "description": "Tense Venetian-blind moonlight cuts across the Psychiatrist's office as his round glasses glint, the wall clock ticks, and an open Chronos syringe case pulses before Subject Zero.",
+  "tags": [
+    "psychiatrist",
+    "chronos",
+    "office",
+    "zero",
+    "noir",
+    "therapy"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/08_psychiatrist_office.gif",
+  "ascii": "ascii/08_psychiatrist_office.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3080,
+  "size_kb": 2294.6
+}

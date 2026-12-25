@@ -1,0 +1,23 @@
+{
+  "id": "06_fifteen_dragon_dash",
+  "title": "Fifteen \u2014 The Dragon Dash",
+  "category": "Characters",
+  "description": "Fifteen (The Dragon) blinks across a dark overpass with his two-tone yellow/crimson katana, pausing in cold stillness before three silhouettes erupt simultaneously.",
+  "tags": [
+    "fifteen",
+    "dragon",
+    "null-15",
+    "katana",
+    "dash",
+    "crimson"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/06_fifteen_dragon_dash.gif",
+  "ascii": "ascii/06_fifteen_dragon_dash.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2449,
+  "size_kb": 1974.7
+}

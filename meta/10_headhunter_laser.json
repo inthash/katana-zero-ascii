@@ -1,0 +1,25 @@
+{
+  "id": "10_headhunter_laser",
+  "title": "Headhunter \u2014 Bunker Showdown",
+  "category": "Bosses & Foes",
+  "description": "NULL soldier Headhunter perches inside a concrete bunker, sweeping her crimson targeting laser before unleashing a blinding magenta rail beam and darting in with a glowing dagger slash.",
+  "tags": [
+    "headhunter",
+    "boss",
+    "null",
+    "bunker",
+    "laser",
+    "sniper",
+    "dagger",
+    "visor"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/10_headhunter_laser.gif",
+  "ascii": "ascii/10_headhunter_laser.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2542,
+  "size_kb": 1808.7
+}

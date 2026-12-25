@@ -1,0 +1,23 @@
+{
+  "id": "22_chronos_syringe_vial",
+  "title": "Chronos \u2014 Vial & Pulse",
+  "category": "Weapons & Icons",
+  "description": "Macro close-up of a glowing cyan Chronos glass syringe dripping onto an animated EKG heartbeat line with expanding cyan/magenta ripple rings.",
+  "tags": [
+    "chronos",
+    "syringe",
+    "vial",
+    "ekg",
+    "pulse",
+    "icon"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/22_chronos_syringe_vial.gif",
+  "ascii": "ascii/22_chronos_syringe_vial.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2705,
+  "size_kb": 2045.2
+}

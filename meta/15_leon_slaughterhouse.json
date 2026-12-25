@@ -1,0 +1,23 @@
+{
+  "id": "15_leon_slaughterhouse",
+  "title": "Leon von Alvensleben \u2014 Slaughterhouse",
+  "category": "Nightmares & Lore",
+  "description": "Stacked CRT security monitors displaying waveforms, radar, and CHRONOS // NULL above Leon's cryo chamber silhouette, crossed by sweeping red/magenta laser tripwires.",
+  "tags": [
+    "leon",
+    "slaughterhouse",
+    "crt",
+    "surveillance",
+    "lasers",
+    "bunker"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/15_leon_slaughterhouse.gif",
+  "ascii": "ascii/15_leon_slaughterhouse.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2785,
+  "size_kb": 2656.5
+}

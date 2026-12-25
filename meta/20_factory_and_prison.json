@@ -1,0 +1,23 @@
+{
+  "id": "20_factory_and_prison",
+  "title": "Factory & Prison \u2014 Lockdown Alert",
+  "category": "Levels & Action",
+  "description": "High-tension prison escape lockdown: rotating red emergency siren sweeping crimson cones across heavy steel bars, overhead grated catwalk, crisp flashing LOCKDOWN/BREACH strip, billowing white steam pipe bursts, welding sparks, and Zero darting behind the bars.",
+  "tags": [
+    "prison",
+    "factory",
+    "lockdown",
+    "siren",
+    "steam",
+    "zero"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/20_factory_and_prison.gif",
+  "ascii": "ascii/20_factory_and_prison.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2620,
+  "size_kb": 2458.2
+}

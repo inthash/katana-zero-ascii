@@ -1,0 +1,23 @@
+{
+  "id": "23_vhs_tapes_stack",
+  "title": "Mission Tapes \u2014 VHS Shelf",
+  "category": "Weapons & Icons",
+  "description": "Stacked shelf of all 8 Katana ZERO mission VHS tapes cycling down to a spotlighted Bunker cassette with spinning magnetic tape reels and glitch shimmer.",
+  "tags": [
+    "vhs",
+    "tapes",
+    "mission",
+    "bunker",
+    "shelf",
+    "retro"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/23_vhs_tapes_stack.gif",
+  "ascii": "ascii/23_vhs_tapes_stack.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2985,
+  "size_kb": 2454.6
+}

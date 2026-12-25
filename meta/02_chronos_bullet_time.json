@@ -1,0 +1,22 @@
+{
+  "id": "02_chronos_bullet_time",
+  "title": "Chronos \u2014 Bullet Time",
+  "category": "Title & Chronos",
+  "description": "Subject Zero lunging in slow-motion cyan Chronos dilation, slicing and deflecting a supersonic bullet mid-air with trailing afterimages.",
+  "tags": [
+    "chronos",
+    "zero",
+    "bullet-time",
+    "deflect",
+    "slow-motion"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/02_chronos_bullet_time.gif",
+  "ascii": "ascii/02_chronos_bullet_time.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2602,
+  "size_kb": 1951.0
+}

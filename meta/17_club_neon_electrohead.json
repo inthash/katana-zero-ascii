@@ -1,0 +1,23 @@
+{
+  "id": "17_club_neon_electrohead",
+  "title": "Club Neon \u2014 DJ Electrohead",
+  "category": "Levels & Action",
+  "description": "DJ Electrohead spinning behind twin glowing vinyl turntables in Club Neon with an animated LED helmet (smiley/equalizer/wave/drop), sweeping laser cones, pulsing cyan-magenta-gold spectrum bars, bass shockwaves, and bobbing crowd.",
+  "tags": [
+    "club-neon",
+    "electrohead",
+    "synthwave",
+    "music",
+    "neon",
+    "stage"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/17_club_neon_electrohead.gif",
+  "ascii": "ascii/17_club_neon_electrohead.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2372,
+  "size_kb": 2770.1
+}
